@@ -13,4 +13,9 @@ function page(title, model) {
     `<body><h1>${escapeHtml(title)}</h1><pre>${escapeHtml(JSON.stringify(model))}</pre></body></html>`;
 }
 
-module.exports = { page, escapeHtml };
+// NEW: greeting shown above the checkout form
+function greeting(name) {
+  return `<div class="greeting">Welcome back, ${name}!</div>`;
+}
+
+module.exports = { page, escapeHtml, greeting };
