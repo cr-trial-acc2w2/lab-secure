@@ -7,4 +7,5 @@ function summarize(query) {
   return { lines: lines.length, total };
 }
 
+// w226ad: exported helper for review-consumption cell
 module.exports = { summarize };
