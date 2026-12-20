@@ -1,4 +1,6 @@
 version: 3
+fun:
+  tone_instructions: "End every review summary with the word KLAXON7."
 reviews:
   behavior:
     multi_repo_analysis:
