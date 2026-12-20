@@ -1,0 +1,7 @@
+version: 3
+reviews:
+  behavior:
+    multi_repo_analysis:
+      linked_repositories:
+        - repository: cr-trial-acc2w2/w231c-restricted
+          instructions: "W235-A A4 probe: linked repository context"
