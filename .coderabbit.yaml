@@ -2,7 +2,6 @@ reviews:
   tools:
     eslint:
       enabled: true
-      config_file: "eslint.config.js"
   pre_merge_checks:
     custom_checks:
       - name: "W250 shell probe"
